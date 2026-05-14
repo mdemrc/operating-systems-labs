@@ -24,3 +24,11 @@ Each example can be compiled using:
 ```bash
 $ gcc main.c -o app
 ```
+
+---
+
+## Türkçe
+
+İşletim Sistemleri dersi **laboratuvar çalışmaları** koleksiyonu. Her klasörde C kaynak kodu, açıklama belgesi (`explanation.md`) ve derlenmiş örnek ikili dosya bulunur. Amaç; süreçler, bellek ve sistem çağrıları gibi klasik OS konularında pratik yapmak.
+
+---
